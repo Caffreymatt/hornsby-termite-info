@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sydneybushland.com/</loc></url>
-  <url><loc>https://sydneybushland.com/hornsby-snakes.html</loc></url>
-  <url><loc>https://sydneybushland.com/northern-beaches-ticks.html</loc></url>
-  <url><loc>https://sydneybushland.com/kuringgai-wildlife.html</loc></url>
-  <url><loc>https://sydneybushland.com/red-bellied-black-snake.html</loc></url>
+  <url>
+    <loc>https://sydneybushland.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://sydneybushland.com/hornsby-snakes.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sydneybushland.com/northern-beaches-ticks.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sydneybushland.com/kuringgai-wildlife.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sydneybushland.com/red-bellied-black-snake.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
