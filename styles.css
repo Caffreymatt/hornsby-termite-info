@@ -9,7 +9,13 @@ ul { padding-left: 1.4rem; }
 .ad-top { margin: 0.5rem 0 1rem; }
 .ad-incontent { margin: 1.4rem 0; }
 .ad-bottom { margin: 1.5rem 0 0.5rem; background: #fff; padding: 0.5rem 0; border-top: 1px solid #ddd; }
-footer { background: #333; color: #ccc; text-align: center; padding: 1.2rem; font-size: 0.85rem; }
+.photo-gallery { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.5rem 0; }
+.photo-gallery figure { margin: 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+.photo-gallery img { width: 100%; height: auto; display: block; }
+.photo-gallery figcaption { padding: 0.6rem 0.8rem; font-size: 0.85rem; color: #444; background: #f0f0f0; }
+@media (min-width: 600px) {
+  .photo-gallery { grid-template-columns: 1fr 1fr; }
+}
 @media (max-width: 600px) {
   header h1 { font-size: 1.35rem; }
   .container { padding: 0.4rem 0.8rem 1.5rem; }
