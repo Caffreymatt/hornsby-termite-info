@@ -1,21 +1,25 @@
-body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; line-height: 1.5; color: #1d1d1f; background: #f5f5f7; margin: 0; -webkit-font-smoothing: antialiased; }
-header { background: #1a5f4a; color: #fff; padding: 1.5rem 1rem; text-align: center; }
+* { box-sizing: border-box; }
+html, body { width: 100%; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; line-height: 1.5; color: #1d1d1f; background: #f5f5f7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+header { background: #1a5f4a; color: #fff; padding: 1.5rem 1rem; text-align: center; width: 100%; }
 header h1 { margin: 0; font-size: 1.75rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
-.container { max-width: 680px; margin: 0 auto; padding: 1rem 1.2rem 3rem; }
+.hero { width: 100%; margin: 0; }
+.hero img { width: 100%; height: auto; display: block; }
+.container { max-width: 680px; margin: 0 auto; padding: 1rem 1.2rem 3rem; width: 100%; }
 h2 { color: #1a5f4a; margin: 2.2rem 0 0.9rem; font-size: 1.4rem; font-weight: 600; letter-spacing: -0.01em; }
 h3 { font-size: 1.1rem; font-weight: 600; margin: 1.4rem 0 0.5rem; color: #333; }
 p, li { margin-bottom: 0.75rem; font-size: 1.05rem; }
 ul { padding-left: 1.3rem; }
-.ad-slot { margin: 1rem 0; text-align: center; min-height: 0; }
+.ad-slot { margin: 1rem 0; text-align: center; min-height: 0; width: 100%; }
 .ad-top { margin: 0.8rem 0 1.2rem; }
 .ad-incontent { margin: 1.6rem 0; }
 .ad-bottom { margin: 2rem 0 0.5rem; background: #fff; padding: 0.8rem 0; border-radius: 12px; }
-figure { margin: 1.2rem 0; }
-figure img { width: 100%; height: auto; display: block; border-radius: 12px; }
+figure { margin: 1.2rem 0; width: 100%; }
+figure img { width: 100%; max-width: 100%; height: auto; display: block; border-radius: 12px; }
 figcaption { font-size: 0.85rem; color: #6e6e73; margin-top: 0.5rem; padding: 0 0.2rem; }
-.photo-gallery { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.5rem 0; }
+.photo-gallery { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.5rem 0; width: 100%; }
 .photo-gallery figure { margin: 0; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-.photo-gallery img { border-radius: 12px 12px 0 0; }
+.photo-gallery img { border-radius: 12px 12px 0 0; width: 100%; }
 .photo-gallery figcaption { padding: 0.7rem 0.9rem; background: #fff; }
 @media (min-width: 640px) {
   .photo-gallery { grid-template-columns: 1fr 1fr; }
