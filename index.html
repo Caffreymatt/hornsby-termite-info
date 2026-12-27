@@ -17,60 +17,91 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Sydney Basin Wildlife Safety: Snakes, Ticks and Pets",
-    "description": "Practical guide for Sydney Basin homeowners on keeping children and pets safe from local wildlife including red bellied black snakes, eastern brown snakes, and paralysis ticks.",
-    "image": "https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/berowra-valley-regional-park/park/benowie-walking-track.jpg",
-    "author": {"@type": "Organization", "name": "Sydney Bushland", "url": "https://sydneybushland.com"},
-    "publisher": {
-      "@type": "Organization",
-      "name": "Sydney Bushland",
-      "url": "https://sydneybushland.com"
-    },
-    "datePublished": "2026-12-27",
-    "dateModified": "2026-12-27",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://sydneybushland.com/"
-    }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "What is the most common snake in Sydney?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The red bellied black snake is the most common snake in Sydney. Snake catchers report it makes up the majority of callouts. It is glossy black with a red or pink underside and is usually found near creeks, dams, or damp yards."
-        }
+        "@type": "WebSite",
+        "@id": "https://sydneybushland.com/#website",
+        "url": "https://sydneybushland.com/",
+        "name": "Sydney Bushland",
+        "description": "Wildlife safety guides for Sydney Basin homeowners"
       },
       {
-        "@type": "Question",
-        "name": "How do I protect my dog from paralysis ticks in Sydney?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Use a vet recommended tick prevention product all year round. Check your dog daily, focusing on the head, neck, ears, under the collar, and between the toes. Keep grass short near the house. If you find a tick or your dog becomes weak or wobbly, go to the vet immediately."
-        }
+        "@type": "Organization",
+        "@id": "https://sydneybushland.com/#organization",
+        "name": "Sydney Bushland",
+        "url": "https://sydneybushland.com/"
       },
       {
-        "@type": "Question",
-        "name": "What should I do if I see a snake in my backyard in Sydney?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Stop, give it space, and back away slowly. Get children and pets inside. Call WIRES on 1300 094 737 or a licensed snake catcher. Do not try to catch or kill the snake."
-        }
+        "@type": "WebPage",
+        "@id": "https://sydneybushland.com/#webpage",
+        "url": "https://sydneybushland.com/",
+        "name": "Sydney Basin Wildlife Safety: Snakes, Ticks and Pets",
+        "isPartOf": {"@id": "https://sydneybushland.com/#website"},
+        "about": {"@id": "https://sydneybushland.com/#article"},
+        "breadcrumb": {"@id": "https://sydneybushland.com/#breadcrumb"}
       },
       {
-        "@type": "Question",
-        "name": "When is magpie swooping season in Sydney?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Magpie swooping season in Sydney is usually from August to October. Keep dogs on a short lead, walk calmly, and wear a hat or use an umbrella. Magpies usually aim for the head."
-        }
+        "@type": "BreadcrumbList",
+        "@id": "https://sydneybushland.com/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sydneybushland.com/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "@id": "https://sydneybushland.com/#article",
+        "headline": "Sydney Basin Wildlife Safety: Snakes, Ticks and Pets",
+        "description": "Practical guide for Sydney Basin homeowners on keeping children and pets safe from local wildlife including red bellied black snakes, eastern brown snakes, and paralysis ticks.",
+        "image": "https://www.nationalparks.nsw.gov.au/-/media/npws/images/parks/berowra-valley-regional-park/park/benowie-walking-track.jpg",
+        "author": {"@id": "https://sydneybushland.com/#organization"},
+        "publisher": {"@id": "https://sydneybushland.com/#organization"},
+        "datePublished": "2026-12-27T00:00:00+11:00",
+        "dateModified": "2026-12-27T19:50:00+11:00",
+        "mainEntityOfPage": {"@id": "https://sydneybushland.com/#webpage"},
+        "keywords": ["red bellied black snake Sydney", "paralysis ticks Sydney", "eastern brown snake", "wildlife safety Sydney Basin", "magpie swooping"]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://sydneybushland.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the most common snake in Sydney?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The red bellied black snake is the most common snake in Sydney. Snake catchers report it makes up the majority of callouts. It is glossy black with a red or pink underside and is usually found near creeks, dams, or damp yards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I protect my dog from paralysis ticks in Sydney?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use a vet recommended tick prevention product all year round. Check your dog daily, focusing on the head, neck, ears, under the collar, and between the toes. Keep grass short near the house. If you find a tick or your dog becomes weak or wobbly, go to the vet immediately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if I see a snake in my backyard in Sydney?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Stop, give it space, and back away slowly. Get children and pets inside. Call WIRES on 1300 094 737 or a licensed snake catcher. Do not try to catch or kill the snake."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When is magpie swooping season in Sydney?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Magpie swooping season in Sydney is usually from August to October. Keep dogs on a short lead, walk calmly, and wear a hat or use an umbrella. Magpies usually aim for the head."
+            }
+          }
+        ]
       }
     ]
   }
